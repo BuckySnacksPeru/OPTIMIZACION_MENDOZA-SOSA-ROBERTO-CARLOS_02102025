@@ -1,0 +1,56 @@
+{
+  "input_csv": "BD_PDV.csv",
+  "client_prefix": "MENDOZA SOSA ROBERTO CARLOS",
+  "filtros": {
+    "Departamentos": [
+      "LimaProvince"
+    ],
+    "Provincias": [
+      "Lima"
+    ],
+    "Distritos": [
+      "Carabayllo",
+      "PuentePiedra"
+    ],
+    "Ruta": []
+  },
+  "cluster": {
+    "vias_file": "vias_Peru.geojson",
+    "reference_point": [
+      -11.849157883591486,
+      -77.07782706275862
+    ],
+    "target_size": 90,
+    "min_size": 80,
+    "max_size": 100,
+    "max_routes": 25,
+    "buffer_m": 50,
+    "eps_metros": 1000,
+    "fusion_dist_max": 1000,
+    "distance_method": "planar"
+  },
+  "polygon": {
+    "polygon_buffer_m": 50,
+    "polygon_method": "convex",
+    "simplify_tolerance": 20,
+    "roads_buffer_m": 50,
+    "allow_multipolygon": false
+  },
+  "naming": {
+    "clean": "./insumos/{prefix}_Datalimpia_{datetime}.csv",
+    "cluster": "./insumos/{prefix}_Rutas_{datetime}.csv",
+    "polygons": "./insumos/{prefix}_Poligonos_{datetime}.geojson",
+    "public_points": "./data/{prefix}_PuntosPublicos_{datetime}.geojson",
+    "public_polygons": "./data/{prefix}_PoligonosPublicos_{datetime}.geojson"
+  },
+  "web": {
+    "map_center": [
+      -11.849157883591486,
+      -77.07782706275862
+    ],
+    "zoom_initial": 13,
+    "zoom_show_polygons": 13,
+    "zoom_show_labels": 17
+  },
+  "now": "20251002"
+}
